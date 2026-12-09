@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\tanie\\OneDrive\\Documents\\activity\\week 4\\Week3_Prototype\\Tests\\Week3_Prototype.Tests.csproj",
+      "projectUniqueName": "C:\\Users\\tanie\\OneDrive\\Documents\\week-4\\Tests\\Week3_Prototype.Tests.csproj",
       "projectName": "Week3_Prototype.Tests",
-      "projectPath": "C:\\Users\\tanie\\OneDrive\\Documents\\activity\\week 4\\Week3_Prototype\\Tests\\Week3_Prototype.Tests.csproj",
+      "projectPath": "C:\\Users\\tanie\\OneDrive\\Documents\\week-4\\Tests\\Week3_Prototype.Tests.csproj",
       "packagesPath": "C:\\Users\\tanie\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\tanie\\OneDrive\\Documents\\activity\\week 4\\Week3_Prototype\\Tests\\obj\\",
+      "outputPath": "C:\\Users\\tanie\\OneDrive\\Documents\\week-4\\Tests\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\tanie\\AppData\\Roaming\\NuGet\\NuGet.Config"
