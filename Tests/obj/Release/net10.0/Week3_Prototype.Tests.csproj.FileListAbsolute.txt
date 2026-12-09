@@ -1,0 +1,15 @@
+C:\Users\tanie\OneDrive\Documents\activity\week 4\Week3_Prototype\Tests\bin\Release\net10.0\Week3_Prototype.Tests.exe
+C:\Users\tanie\OneDrive\Documents\activity\week 4\Week3_Prototype\Tests\bin\Release\net10.0\Week3_Prototype.Tests.deps.json
+C:\Users\tanie\OneDrive\Documents\activity\week 4\Week3_Prototype\Tests\bin\Release\net10.0\Week3_Prototype.Tests.runtimeconfig.json
+C:\Users\tanie\OneDrive\Documents\activity\week 4\Week3_Prototype\Tests\bin\Release\net10.0\Week3_Prototype.Tests.dll
+C:\Users\tanie\OneDrive\Documents\activity\week 4\Week3_Prototype\Tests\bin\Release\net10.0\Week3_Prototype.Tests.pdb
+C:\Users\tanie\OneDrive\Documents\activity\week 4\Week3_Prototype\Tests\obj\Release\net10.0\Week3_Prototype.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tanie\OneDrive\Documents\activity\week 4\Week3_Prototype\Tests\obj\Release\net10.0\Week3_Prototype.Tests.AssemblyInfoInputs.cache
+C:\Users\tanie\OneDrive\Documents\activity\week 4\Week3_Prototype\Tests\obj\Release\net10.0\Week3_Prototype.Tests.AssemblyInfo.cs
+C:\Users\tanie\OneDrive\Documents\activity\week 4\Week3_Prototype\Tests\obj\Release\net10.0\Week3_Prototype.Tests.csproj.CoreCompileInputs.cache
+C:\Users\tanie\OneDrive\Documents\activity\week 4\Week3_Prototype\Tests\obj\Release\net10.0\Week3_Prototype.Tests.sourcelink.json
+C:\Users\tanie\OneDrive\Documents\activity\week 4\Week3_Prototype\Tests\obj\Release\net10.0\Week3_Prototype.Tests.dll
+C:\Users\tanie\OneDrive\Documents\activity\week 4\Week3_Prototype\Tests\obj\Release\net10.0\refint\Week3_Prototype.Tests.dll
+C:\Users\tanie\OneDrive\Documents\activity\week 4\Week3_Prototype\Tests\obj\Release\net10.0\Week3_Prototype.Tests.pdb
+C:\Users\tanie\OneDrive\Documents\activity\week 4\Week3_Prototype\Tests\obj\Release\net10.0\Week3_Prototype.Tests.genruntimeconfig.cache
+C:\Users\tanie\OneDrive\Documents\activity\week 4\Week3_Prototype\Tests\obj\Release\net10.0\ref\Week3_Prototype.Tests.dll
