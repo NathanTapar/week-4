@@ -1,0 +1,2 @@
+DATABASE BLOCKED | LocalDB integration could not complete; verify SQL Server LocalDB installation.
+DATABASE CLEANUP NOTE | cleanup could not be confirmed: 2

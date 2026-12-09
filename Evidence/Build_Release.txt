@@ -1,0 +1,9 @@
+  Week3_Prototype.Tests -> C:\Users\tanie\OneDrive\Documents\activity\week 4\Week3_Prototype\Tests\bin\Release\net10.0\Week3_Prototype.Tests.dll
+  Week3_Prototype -> C:\Users\tanie\OneDrive\Documents\activity\week 4\Week3_Prototype\Week3_Prototype\bin\Release\net10.0-windows\Week3_Prototype.dll
+  CrudTests -> C:\Users\tanie\OneDrive\Documents\activity\week 4\Week3_Prototype\CrudTests\bin\Release\net10.0-windows\CrudTests.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.09

@@ -1,0 +1,46 @@
+PASS: New catalog starts empty
+PASS: Valid addition creates an available original LibraryBook
+PASS: Addition trims all inputs and preserves internal spaces
+PASS: Smallest positive ID is accepted
+PASS: Largest positive Int32 ID is accepted
+PASS: Duplicate numeric ID is rejected
+PASS: Leading-zero duplicate ID is rejected
+PASS: Normalized first ID also rejects duplicate
+Original has been borrowed successfully.
+PASS: Failed addition preserves an existing borrowed book
+PASS: Removing a selected book preserves the other entry
+PASS: Removing the same book twice reports no second removal
+PASS: Removing a different object with the same ID preserves entries
+PASS: Removing from an empty catalog returns false
+PASS: A removed ID can be added again
+PASS: Book collection cannot be changed through a mutable collection interface
+Clean Code has been borrowed successfully.
+Clean Code is already borrowed!
+Clean Code has been returned successfully.
+Clean Code is not currently borrowed!
+PASS: Original borrow and return methods preserve availability invariants
+PASS: empty Book ID is rejected without adding
+PASS: empty title is rejected without adding
+PASS: empty author is rejected without adding
+PASS: whitespace Book ID is rejected without adding
+PASS: whitespace title is rejected without adding
+PASS: whitespace author is rejected without adding
+PASS: null Book ID is rejected without adding
+PASS: null title is rejected without adding
+PASS: null author is rejected without adding
+PASS: ID containing zero is rejected
+PASS: ID containing zero with leading zeros is rejected
+PASS: ID containing negative number is rejected
+PASS: ID containing explicit plus sign is rejected
+PASS: ID containing decimal fraction is rejected
+PASS: ID containing group separator is rejected
+PASS: ID containing letters is rejected
+PASS: ID containing internal space is rejected
+PASS: ID containing internal tab is rejected
+PASS: ID containing trailing null character is rejected
+PASS: ID containing exponent notation is rejected
+PASS: ID containing hexadecimal notation is rejected
+PASS: ID containing Int32 overflow is rejected
+PASS: ID containing large overflow is rejected
+PASS: ID containing non-ASCII digits is rejected
+Tests: 40; Passed: 40; Failed: 0

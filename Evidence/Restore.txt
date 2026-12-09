@@ -1,0 +1,4 @@
+  Determining projects to restore...
+  Restored C:\Users\tanie\OneDrive\Documents\activity\week 4\Week3_Prototype\Week3_Prototype\Week3_Prototype.csproj (in 11.43 sec).
+  Restored C:\Users\tanie\OneDrive\Documents\activity\week 4\Week3_Prototype\CrudTests\CrudTests.csproj (in 11.43 sec).
+  1 of 3 projects are up-to-date for restore.
